@@ -6,7 +6,7 @@ mean_scoops = 2.5              # 1.1 Average scoops bought per person
 std_scoops = 0.5               # 1.2 Standard deviation of scoops bought (marked as fake data in sheet)
 min_scoops = 0.0               # 1.3 Minimum scoops bought per person (0 gallons)
 max_scoops = 3.0               # 1.4 Maximum scoops bought per person (3 scoops * 0.05 gal = 0.15 gal)
-milk_per_scoop = 0.05          # 1.5 Gallons of milk per scoop of ice cream
+milk_per_scoop = 0.0205          # 1.5 Gallons of milk per scoop of ice cream
 
 # 2. Initialize a reproducible NumPy generator for 10,000 simulations
 rng = np.random.default_rng(seed=42)  # 2.1 Fixed seed so results are reproducible
